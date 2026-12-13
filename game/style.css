@@ -1,0 +1,34 @@
+/* Glimmerdeep Delve — page chrome around the canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0d0a1a;
+  color: #f2ead8;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+canvas#game {
+  width: min(1024px, 96vw);
+  height: auto;
+  background: #141021;
+  border: 2px solid #4a3f7d;
+  border-radius: 8px;
+  box-shadow: 0 0 40px rgba(107, 90, 168, 0.35);
+}
+
+p.hint {
+  margin: 0;
+  font-size: 14px;
+  color: #a89ec7;
+}
